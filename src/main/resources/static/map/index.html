@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GIS 地图 / 室内平面图</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet-distortableimage@0.21.9/dist/vendor.css" crossorigin="" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet-distortableimage@0.21.9/dist/leaflet.distortableimage.css" crossorigin="" />
+  <link rel="stylesheet" href="./app.css" />
+</head>
+<body>
+  <div class="toolbar">
+    <div class="title">Leaflet GIS 缩放切换室内平面图</div>
+    <div class="right">
+      <div class="coords" id="coords">lat: ---, lng: ---</div>
+      <div class="actions">
+        <button class="btn" id="pickNW" type="button">取左上角(NW)</button>
+        <button class="btn" id="pickSE" type="button">取右下角(SE)</button>
+        <button class="btn" id="fitOverlay" type="button">定位到平面图</button>
+        <button class="btn" id="copyCorners" type="button">复制角点</button>
+        <button class="btn" id="saveCorners" type="button">保存角点</button>
+        <button class="btn danger" id="clearCorners" type="button">清除角点</button>
+      </div>
+      <div class="status" id="status">加载中...</div>
+    </div>
+  </div>
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="https://unpkg.com/leaflet-distortableimage@0.21.9/dist/vendor.js" crossorigin=""></script>
+  <script src="https://unpkg.com/leaflet-distortableimage@0.21.9/dist/leaflet.distortableimage.js" crossorigin=""></script>
+  <script src="./app.js"></script>
+</body>
+</html>
+
